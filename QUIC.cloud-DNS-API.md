@@ -2,7 +2,7 @@
 
 This uses the QUIC.cloud DNS API.
 
-## Obtain an API key from the QUIC.cloude system.  If you do not already have one, once logged into QUIC.cloud:
+## Obtain an API key from the QUIC.cloud system.  If you do not already have one, once logged into QUIC.cloud:
 
 - Select the Human icon at the top right of the screen and select **Edit Profile**
 - On the left side of the screen, press the **API Access** item.
